@@ -153,7 +153,7 @@ config:
   themeCSS: ".node.request *, .node.response * { filter: none !important; }"
 ---
 flowchart LR
-  accTitle: fdeを育てる仕事の要求
+  accTitle: FDEの仕事関係者のニーズ
   accDescr: fdeエンジニアは修正の影響先を追いたい。仕事関係者は普段の言葉で仕事を捉え、目的とのつながりを知り、納得して進め方を決めたい。
   %% 旧要求モデルの R1–R4 を復帰。右列は対応案で、対応済みを意味しない。
   a_product_owner@{ label: "fdeエンジニア", img: "https://raw.githubusercontent.com/maakbo/fde/main/assets/icons/maakbo/user.svg", pos: "b", w: 28, h: 28, constraint: "on" }
